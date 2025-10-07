@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoFood - Inovação Sustentável</title>
+  <style>
+    /* ====== ESTILOS GERAIS ====== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #f5fff5;
+      color: #033d1c;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, #00a86b, #006644);
+      color: white;
+      padding: 20px 40px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    header h1 {
+      font-size: 2.2em;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #b2f5bf;
+    }
+
+    section {
+      padding: 50px 10%;
+    }
+
+    h2 {
+      color: #008037;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+
+    .btn {
+      background-color: #00a86b;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #008037;
+    }
+
+    footer {
+      background-color: #004d26;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    /* Responsivo */
+    @media (max-width: 768px) {
+      section { padding: 30px 5%; }
+      header h1 { font-size: 1.7em; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>EcoFood 🌿</h1>
+    <p>Inovando com propósito e sustentabilidade</p>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#metodologia">Metodologia</a>
+      <a href="#processos">Processos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="sobre">
+    <h2>Sobre a EcoFood</h2>
+    <p>
+      A <strong>EcoFood</strong> é uma startup que aplica os princípios do <em>Design Thinking</em> para transformar a forma como produzimos e consumimos alimentos. 
+      Nosso objetivo é colocar o ser humano e o planeta no centro das decisões, criando soluções sustentáveis e inovadoras que unem tecnologia e empatia.
+    </p>
+    <p>
+      Trabalhamos com inovação verde, design centrado no ser humano e impacto social positivo. Nossa missão é promover hábitos alimentares sustentáveis e reduzir o desperdício de alimentos através da criatividade e da tecnologia.
+    </p>
+  </section>
+
+  <section id="metodologia">
+    <h2>Metodologia</h2>
+    <p>
+      Inspirados pelo Design Thinking, seguimos um processo que valoriza a empatia, a experimentação e a colaboração. 
+      Nosso método é iterativo, permitindo que novas ideias surjam a partir da observação real das necessidades dos nossos clientes e do meio ambiente.
+    </p>
+    <button class="btn" onclick="mostrarMais()">Ver mais sobre as fases</button>
+    <div id="fases" class="hidden">
+      <h3>As 5 Fases do Design Thinking:</h3>
+      <ul>
+        <li><strong>Empatia:</strong> Compreender profundamente as pessoas e suas necessidades.</li>
+        <li><strong>Definição:</strong> Sintetizar os insights em um desafio claro e acionável.</li>
+        <li><strong>Ideação:</strong> Gerar e explorar ideias criativas.</li>
+        <li><strong>Prototipagem:</strong> Transformar ideias em soluções tangíveis.</li>
+        <li><strong>Teste:</strong> Validar as soluções com usuários reais.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="processos">
+    <h2>Processos e Inovação</h2>
+    <p>
+      A EcoFood aplica frameworks modernos, como o modelo da <strong>d.school de Stanford</strong> e o <strong>Double Diamond</strong>, para garantir soluções centradas no ser humano e na sustentabilidade.
+    </p>
+    <p>
+      Cada projeto é testado com base em empatia, colaboração e impacto positivo. Nosso foco é gerar soluções que sejam viáveis, desejáveis e sustentáveis.
+    </p>
+  </section>
+
+  <section id="contato">
+    <h2>Entre em Contato</h2>
+    <p>Quer saber mais sobre como inovar com sustentabilidade? Fale com a equipe EcoFood!</p>
+    <button class="btn" onclick="alert('Obrigado por entrar em contato com a EcoFood! 🌱')">Fale Conosco</button>
+  </section>
+
+  <footer>
+    <p>© 2025 EcoFood - Todos os direitos reservados</p>
+  </footer>
+
+  <script>
+    function mostrarMais() {
+      const fases = document.getElementById('fases');
+      fases.classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>
